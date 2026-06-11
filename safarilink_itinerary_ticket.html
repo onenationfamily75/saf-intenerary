@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SafariLink Itinerary — Reservation SL2026</title>
+<style>
+  @page { size: A4; margin: 18mm; }
+  body { font-family: Arial, Helvetica, sans-serif; color:#222; font-size:12px; margin:0; padding:20px; background:#fff; }
+  .box { border:1px solid #b8c2cc; margin-bottom:14px; }
+  .box-header { background:#f4f6f8; padding:8px 12px; font-weight:bold; font-size:12px; letter-spacing:.5px; border-bottom:1px solid #b8c2cc; }
+  .traveler { padding:10px 12px; display:flex; justify-content:space-between; }
+  .label { color:#666; font-size:11px; }
+  .val { font-weight:bold; font-size:12px; margin-top:2px; }
+  .flight-header { background:#fff; padding:10px 12px; font-weight:bold; font-size:12px; border-bottom:1px solid #b8c2cc; }
+  .flight-header .plane { display:inline-block; width:18px; height:18px; border:1px solid #222; border-radius:50%; text-align:center; line-height:16px; margin-right:8px; }
+  .flight-body { display:grid; grid-template-columns: 1.1fr 2.2fr 1.1fr; }
+  .col { padding:12px; border-right:1px solid #e0e4e8; }
+  .col:last-child { border-right:none; background:#f4f6f8; }
+  .airline { font-weight:bold; font-size:13px; margin-top:6px; }
+  .logo { width:60px; height:36px; background:#0a2756; color:#f5b400; font-weight:bold; display:flex; align-items:center; justify-content:center; font-size:11px; letter-spacing:1px; }
+  .meta-row { margin-top:8px; font-size:11px; }
+  .meta-row span.l { color:#666; display:inline-block; width:90px; }
+  .meta-row span.v { font-weight:bold; }
+  .da { display:grid; grid-template-columns:1fr 60px 1fr; align-items:center; }
+  .da .arrow { text-align:center; color:#444; font-size:10px; }
+  .da .arrow .line { border-top:1px solid #444; position:relative; margin:4px 0; }
+  .da .arrow .line:after { content:"▶"; position:absolute; right:-2px; top:-8px; font-size:9px; }
+  .point .lab { color:#666; font-size:11px; }
+  .point .code { font-size:22px; font-weight:bold; margin-top:2px; }
+  .point .airport { font-size:11px; margin-top:6px; line-height:1.4; }
+  .point .time { font-size:18px; font-weight:bold; margin-top:6px; }
+  .point .date { font-size:11px; color:#444; }
+  .fare { border:1px solid #b8c2cc; }
+  .fare .row { display:flex; justify-content:space-between; padding:8px 12px; border-bottom:1px solid #e0e4e8; font-size:12px; }
+  .fare .row:last-child { border-bottom:none; background:#0a2756; color:#fff; font-weight:bold; font-size:14px; }
+  h1 { font-size:18px; margin:0 0 4px 0; }
+  .sub { color:#666; font-size:11px; margin-bottom:14px; }
+</style>
+</head>
+<body>
+
+<h1>SafariLink Aviation — Flight Itinerary</h1>
+<div class="sub">Issued: 11 Jun 2026 · Currency: USD</div>
+
+<div class="box">
+  <div class="box-header">TRAVELER</div>
+  <div class="traveler">
+    <div>
+      <div class="label">Passengers (2)</div>
+      <div class="val">PASSENGER 1<br>PASSENGER 2</div>
+    </div>
+    <div>
+      <div class="label">Reservation number</div>
+      <div class="val">SL2026-WIL</div>
+    </div>
+  </div>
+</div>
+
+<!-- LEG 1 -->
+<div class="box">
+  <div class="flight-header"><span class="plane">✈</span>FLIGHT — SAFARILINK (F2) 01 &nbsp; — &nbsp; WED, 18 FEB 2026</div>
+  <div class="flight-body">
+    <div class="col">
+      <div class="logo">F2</div>
+      <div class="airline">SafariLink (F2)</div>
+      <div class="meta-row"><span class="l">Flight number:</span><span class="v">F2 – 01</span></div>
+      <div class="meta-row"><span class="l">Airline code:</span><span class="v">SL2026</span></div>
+      <div class="meta-row"><span class="l">Status:</span><span class="v">Confirmed</span></div>
+      <div class="meta-row"><span class="l">Duration:</span><span class="v">1H 00M</span></div>
+    </div>
+    <div class="col">
+      <div class="da">
+        <div class="point">
+          <div class="lab">Depart</div>
+          <div class="code">WIL</div>
+          <div class="airport">Wilson Airport<br>Nairobi, Kenya</div>
+          <div class="time">10:00</div>
+          <div class="date">Feb 18, 2026</div>
+        </div>
+        <div class="arrow">1H<div class="line"></div>00M</div>
+        <div class="point">
+          <div class="lab">Arrive</div>
+          <div class="code">OLX</div>
+          <div class="airport">Olkiombo Airstrip<br>Masai Mara, Kenya</div>
+          <div class="time">11:00</div>
+          <div class="date">Feb 18, 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="label">Class Of Service:</div><div class="val">Economy</div>
+      <div class="label" style="margin-top:8px">Aircraft:</div><div class="val">Cessna Caravan</div>
+      <div class="label" style="margin-top:8px">Baggage:</div><div class="val">15 kg soft bag</div>
+      <div class="label" style="margin-top:8px">Seat:</div><div class="val">Open seating</div>
+    </div>
+  </div>
+</div>
+
+<!-- LEG 2a -->
+<div class="box">
+  <div class="flight-header"><span class="plane">✈</span>FLIGHT — SAFARILINK (F2) 02 &nbsp; — &nbsp; SUN, 22 FEB 2026</div>
+  <div class="flight-body">
+    <div class="col">
+      <div class="logo">F2</div>
+      <div class="airline">SafariLink (F2)</div>
+      <div class="meta-row"><span class="l">Flight number:</span><span class="v">F2 – 02</span></div>
+      <div class="meta-row"><span class="l">Airline code:</span><span class="v">SL2026</span></div>
+      <div class="meta-row"><span class="l">Status:</span><span class="v">Confirmed</span></div>
+      <div class="meta-row"><span class="l">Duration:</span><span class="v">1H 20M</span></div>
+    </div>
+    <div class="col">
+      <div class="da">
+        <div class="point">
+          <div class="lab">Depart</div>
+          <div class="code">OLX</div>
+          <div class="airport">Olkiombo Airstrip<br>Masai Mara, Kenya</div>
+          <div class="time">11:00</div>
+          <div class="date">Feb 22, 2026</div>
+        </div>
+        <div class="arrow">1H<div class="line"></div>20M</div>
+        <div class="point">
+          <div class="lab">Arrive</div>
+          <div class="code">WIL</div>
+          <div class="airport">Wilson Airport<br>Nairobi, Kenya</div>
+          <div class="time">12:20</div>
+          <div class="date">Feb 22, 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="label">Class Of Service:</div><div class="val">Economy</div>
+      <div class="label" style="margin-top:8px">Aircraft:</div><div class="val">Cessna Caravan</div>
+      <div class="label" style="margin-top:8px">Layover at WIL:</div><div class="val">1H 40M</div>
+      <div class="label" style="margin-top:8px">Seat:</div><div class="val">Open seating</div>
+    </div>
+  </div>
+</div>
+
+<!-- LEG 2b -->
+<div class="box">
+  <div class="flight-header"><span class="plane">✈</span>FLIGHT — SAFARILINK (F2) 51 &nbsp; — &nbsp; SUN, 22 FEB 2026</div>
+  <div class="flight-body">
+    <div class="col">
+      <div class="logo">F2</div>
+      <div class="airline">SafariLink (F2)</div>
+      <div class="meta-row"><span class="l">Flight number:</span><span class="v">F2 – 51</span></div>
+      <div class="meta-row"><span class="l">Airline code:</span><span class="v">SL2026</span></div>
+      <div class="meta-row"><span class="l">Status:</span><span class="v">Confirmed</span></div>
+      <div class="meta-row"><span class="l">Duration:</span><span class="v">2H 15M</span></div>
+    </div>
+    <div class="col">
+      <div class="da">
+        <div class="point">
+          <div class="lab">Depart</div>
+          <div class="code">WIL</div>
+          <div class="airport">Wilson Airport<br>Nairobi, Kenya</div>
+          <div class="time">14:00</div>
+          <div class="date">Feb 22, 2026</div>
+        </div>
+        <div class="arrow">2H<div class="line"></div>15M</div>
+        <div class="point">
+          <div class="lab">Arrive</div>
+          <div class="code">LAU</div>
+          <div class="airport">Manda Airport<br>Lamu, Kenya</div>
+          <div class="time">16:15</div>
+          <div class="date">Feb 22, 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="label">Class Of Service:</div><div class="val">Economy</div>
+      <div class="label" style="margin-top:8px">Aircraft:</div><div class="val">Cessna Caravan</div>
+      <div class="label" style="margin-top:8px">Baggage:</div><div class="val">15 kg soft bag</div>
+      <div class="label" style="margin-top:8px">Seat:</div><div class="val">Open seating</div>
+    </div>
+  </div>
+</div>
+
+<!-- LEG 3 -->
+<div class="box">
+  <div class="flight-header"><span class="plane">✈</span>FLIGHT — SAFARILINK (F2) 52 &nbsp; — &nbsp; FRI, 27 FEB 2026</div>
+  <div class="flight-body">
+    <div class="col">
+      <div class="logo">F2</div>
+      <div class="airline">SafariLink (F2)</div>
+      <div class="meta-row"><span class="l">Flight number:</span><span class="v">F2 – 52</span></div>
+      <div class="meta-row"><span class="l">Airline code:</span><span class="v">SL2026</span></div>
+      <div class="meta-row"><span class="l">Status:</span><span class="v">Confirmed</span></div>
+      <div class="meta-row"><span class="l">Duration:</span><span class="v">2H 30M</span></div>
+    </div>
+    <div class="col">
+      <div class="da">
+        <div class="point">
+          <div class="lab">Depart</div>
+          <div class="code">LAU</div>
+          <div class="airport">Manda Airport<br>Lamu, Kenya</div>
+          <div class="time">16:45</div>
+          <div class="date">Feb 27, 2026</div>
+        </div>
+        <div class="arrow">2H<div class="line"></div>30M</div>
+        <div class="point">
+          <div class="lab">Arrive</div>
+          <div class="code">WIL</div>
+          <div class="airport">Wilson Airport<br>Nairobi, Kenya</div>
+          <div class="time">19:15</div>
+          <div class="date">Feb 27, 2026</div>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="label">Class Of Service:</div><div class="val">Economy</div>
+      <div class="label" style="margin-top:8px">Aircraft:</div><div class="val">Cessna Caravan</div>
+      <div class="label" style="margin-top:8px">Baggage:</div><div class="val">15 kg soft bag</div>
+      <div class="label" style="margin-top:8px">Seat:</div><div class="val">Open seating</div>
+    </div>
+  </div>
+</div>
+
+<!-- FARE -->
+<div class="fare">
+  <div class="row"><span>Leg 1 · WIL → OLX (Masai Mara) — 2 passengers</span><span>$600.00</span></div>
+  <div class="row"><span>Leg 2 · OLX → WIL → LAU (Lamu) — 2 passengers</span><span>$600.00</span></div>
+  <div class="row"><span>Leg 3 · LAU → WIL (Nairobi) — 2 passengers</span><span>$600.00</span></div>
+  <div class="row"><span>TOTAL — ROUND TRIP (2 PASSENGERS)</span><span>$1,800.00 USD</span></div>
+</div>
+
+<p style="font-size:10px; color:#666; margin-top:12px;">
+All times are local. Check-in 1 hour prior to departure at Wilson Airport (WIL). Baggage allowance 15 kg per passenger in soft bags. Itinerary subject to operational changes by SafariLink Aviation.
+</p>
+
+</body>
+</html>
